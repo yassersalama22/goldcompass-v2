@@ -1,0 +1,50 @@
+{
+  "contractVersion": 1,
+  "slug": "fed-s-december-rate-hike-weighs-on-gold-what-it-means",
+  "title": "Fed's December Rate Hike Weighs on Gold — What It Means",
+  "description": "The Federal Reserve raised rates to 4.00%–4.25% and signalled more hikes in 2027, pulling gold back from a three-week high. Here's why rates and gold move in opposite directions.",
+  "category": "Central Banks",
+  "kind": "market-update",
+  "tags": [
+    "federal reserve",
+    "interest rates",
+    "gold price",
+    "monetary policy",
+    "real yields"
+  ],
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T11:26:49.356Z",
+  "origin": "generated",
+  "status": "published",
+  "bodyMarkdown": "## The headline\n\nGold slipped this week after the Federal Reserve delivered a widely expected interest-rate increase and surprised markets with a more aggressive outlook for 2027. The Fed hiked rates by 25 basis points on Wednesday and signalled more increases next year, as policymakers brushed off President Donald Trump's demands for a rate cut and pressed on with efforts to contain inflation that Fed chair Kevin Warsh decried as \"too high.\"\n\nThe move pushed the benchmark rate higher. The federal funds rate now stands at 4 to 4.25 percent. A \"basis point\" is one-hundredth of a percentage point, so a 25-basis-point hike equals a quarter of a percentage point.\n\nGold's reaction was swift. Spot gold fell more than 1% on Thursday, retreating from a three-week high hit in the previous session, as investors assessed the Fed's interest-rate hike and signals of further tightening. Spot gold was down 1.6% at $3,775.19 per ounce after hitting its highest level since November 18 on Wednesday.\n\n## Why rates and gold pull in opposite directions\n\nThe core relationship is simple. Gold pays no interest or dividends — its return comes only from price changes. When central banks lift rates, assets like cash and government bonds pay more, making a non-yielding asset relatively less attractive. As market commentary this week put it, elevated rates boost returns on interest-bearing assets, reducing the attractiveness of gold, which pays no interest.\n\nThe mechanism that matters most is the **real yield** — the interest rate after subtracting inflation. When real yields rise, the \"opportunity cost\" of holding gold goes up, because an investor gives up more guaranteed interest income to hold bullion. This is why gold is traditionally seen as an inflation hedge, but elevated rates make non-yielding bullion less attractive.\n\n## The 2027 signal rattled the market more than the hike itself\n\nThe quarter-point move was no shock. Before the meeting, the Fed was scheduled to announce its policy decision at 1900 GMT, with a 25-basis-point rate hike widely anticipated. What moved prices was the Fed's projection for the year ahead.\n\nAnalysts described the decision as a hawkish hike, as updated interest rate projections point to a much steeper tightening path next year. The federal funds rate is projected to rise to 4.6% next year, up from the 4.1% forecast in September. In plain terms, \"hawkish\" means leaning toward higher rates to fight inflation, while \"dovish\" means favouring lower rates to support growth and jobs.\n\nThat shift was significant enough to reshape forecasts across Wall Street. Fed policymakers' forecast for two, if not three, more rate hikes next year prompted several Wall Street firms to rewrite their own forecasts. The \"dot plot\" they refer to is a chart in which each policymaker marks where they expect rates to go — a key clue investors watch for the policy direction.\n\n## The bigger picture for everyday investors\n\nIt helps to remember how unusual this cycle is. The Fed delivered its first rate hike in three years in September and has since signalled it remains committed to bringing inflation back to target. Gold had actually been climbing into the meeting on softer economic data. Bullion rose over 3% last week after data showed the U.S. economy unexpectedly shed jobs in November and employment gains in the prior two months were revised lower, clouding the Fed's interest rate outlook for 2027.\n\nThat tug-of-war — weak jobs data (supportive of gold) versus a hawkish Fed (a headwind for gold) — explains why price swings have been sharp in both directions. Investor flows reflect the caution. According to the World Gold Council, global gold-backed exchange-traded funds shed $1.6 billion in November, ending a four-month run of inflows, with North America leading the outflows. ETF flows are a useful gauge of how large investors are positioning, though they are only one piece of overall demand.\n\n## What to watch next\n\nThe immediate test is inflation. Markets are now focused on upcoming U.S. consumer price index data, which will shape expectations for how far the Fed goes in 2027. If inflation cools faster than feared, the case for additional hikes weakens — and a key headwind for gold could ease. If it stays hot, the Fed's hawkish path looks more justified.\n\nThe longer-term question is whether the structural forces that have supported gold — including central-bank reserve diversification — can offset the drag from higher rates. For non-expert investors, the takeaway is not to predict the next move but to understand the relationship: rising rates and real yields tend to pressure gold, while the metal's role as a diversifier is judged over years, not days.",
+  "sources": [
+    {
+      "title": "Gold falls from 3-week high as markets assess Fed decision (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html"
+    },
+    {
+      "title": "Gold edges down as traders brace for Fed's final rate decision of the year (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/08/gold-metals-silver-dollar-federal-reserve.html"
+    },
+    {
+      "title": "Gold trades steady as investors await Fed rate decision (CNBC)",
+      "url": "https://www.cnbc.com/amp/2026/12/09/gold-federal-reserve-metals-silver.html"
+    },
+    {
+      "title": "Gold subdued as US Fed rate decision looms (Business Recorder)",
+      "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms"
+    },
+    {
+      "title": "Gold falls from 3-week high as markets assess Fed decision (Business Recorder)",
+      "url": "https://www.brecorder.com/news/40452976/gold-falls-from-3-week-high-as-markets-assess-fed-decision"
+    },
+    {
+      "title": "Gold prices hit with wave of selling as Fed raises rates, signals two more hikes in 2027 (Kitco News)",
+      "url": "https://www.kitco.com/news/article/2026-12-09/gold-prices-hit-wave-selling-fed-raises-rates-signals-two-more-hikes-2027"
+    },
+    {
+      "title": "Gold, Silver Prices Sink as Fed Hikes Rates (Investing News Network)",
+      "url": "https://investingnews.com/federal-reserve-gold-price/"
+    }
+  ]
+}
