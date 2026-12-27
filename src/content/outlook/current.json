@@ -1,15 +1,15 @@
 {
   "contractVersion": 1,
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T17:37:49.673Z",
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T17:46:44.635Z",
   "origin": "generated",
   "status": "published",
-  "summary": "Gold sits at $3,613.91, about 34.2% below its January high and below both its 50-day and 200-day averages, with every return window from 20 days to 1 year negative. The broad dollar is at a 1-year high and 10-year real yields near one. The scorecard reads SELL on both horizons; no dated bullish event justifies a change, so both calls stand as SELL.",
+  "summary": "Gold sits at $3,616.44, up a fraction on the day but 34.2% below its January high of $5,496 and close to the November low of $3,533. The broad dollar at a one-year high and firm real yields keep pressure on, reinforced by the Fed's December 9 rate hike to 4.00%-4.25%. The scorecard reads SELL on both horizons; nothing dated shifts either call. Short term: SELL. Long term: SELL.",
   "spot": {
-    "price": 3613.91,
+    "price": 3616.44,
     "currency": "USD",
-    "asOf": "2026-12-26T17:15:52.000Z",
-    "changePct": -0.014627192425429317
+    "asOf": "2026-12-27T17:45:21.000Z",
+    "changePct": 0.08536091413396582
   },
   "macro": {
     "indicators": [
@@ -59,20 +59,20 @@
       }
     ],
     "source": "Source: FRED, Federal Reserve Bank of St. Louis (Board of Governors; U.S. Treasury)",
-    "fetchedAt": "2026-12-26T17:16:44.151Z"
+    "fetchedAt": "2026-12-27T17:45:37.259Z"
   },
   "context": {
-    "asOf": "2026-12-26",
+    "asOf": "2026-12-27",
     "high52w": {
       "price": 5495.62,
       "date": "2026-01-29"
     },
-    "drawdownPct": -34.24,
-    "ma50": 3722.3,
-    "ma200": 4084.09,
-    "ret20d": -3.65,
-    "ret90d": -15.56,
-    "ret365d": -20.64
+    "drawdownPct": -34.19,
+    "ma50": 3713.42,
+    "ma200": 4081.08,
+    "ret20d": -4.34,
+    "ret90d": -15.05,
+    "ret365d": -20.83
   },
   "scorecard": {
     "rulesVersion": "2026-11-15.1",
@@ -82,19 +82,19 @@
         {
           "key": "momentum20d",
           "reading": -1,
-          "value": -3.65,
+          "value": -4.34,
           "unit": "percent"
         },
         {
           "key": "trend50d",
           "reading": -1,
-          "value": -2.91,
+          "value": -2.61,
           "unit": "percent"
         },
         {
           "key": "stretch50d",
           "reading": 0,
-          "value": -2.91,
+          "value": -2.61,
           "unit": "percent"
         },
         {
@@ -117,25 +117,25 @@
         {
           "key": "trend200d",
           "reading": -1,
-          "value": -11.51,
+          "value": -11.39,
           "unit": "percent"
         },
         {
           "key": "maCross",
           "reading": -1,
-          "value": -8.86,
+          "value": -9.01,
           "unit": "percent"
         },
         {
           "key": "return90d",
           "reading": -1,
-          "value": -15.56,
+          "value": -15.05,
           "unit": "percent"
         },
         {
           "key": "drawdown52w",
           "reading": -1,
-          "value": -34.24,
+          "value": -34.19,
           "unit": "percent"
         },
         {
@@ -155,28 +155,36 @@
   },
   "drivers": [
     {
-      "title": "Gold eases further in late-December trade",
+      "title": "Fed raises rates to 4.00%-4.25% at December meeting",
       "direction": "bearish",
-      "horizon": "both",
-      "eventDate": "2026-12-21",
-      "summary": "Gold traded near $3,643 on 2026-12-21, down from about $3,664 a week earlier, extending a soft run into year-end. Continued weakness keeps spot below its key moving averages.",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-21-111002601.html"
+      "horizon": "long",
+      "eventDate": "2026-12-09",
+      "summary": "The Federal Reserve hiked by 25 basis points to 4.00%-4.25% on December 9, with a hawkish 2027 outlook. Higher policy rates raise the opportunity cost of holding non-yielding gold.",
+      "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm"
     },
     {
-      "title": "Broad dollar index at a 1-year high",
+      "title": "Reserve Bank of Australia sells 36 tonnes of gold",
       "direction": "bearish",
-      "horizon": "both",
-      "eventDate": "2026-12-18",
-      "summary": "The Federal Reserve's trade-weighted broad dollar index reached 125.88, higher than every other reading in the past year and up over both 30 and 90 days. A strong dollar raises the cost of gold for non-dollar buyers and weighs on the price.",
-      "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+      "horizon": "long",
+      "eventDate": "2026-12-14",
+      "summary": "The RBA disclosed a 36-tonne gold sale on December 14, a reminder that official-sector activity is not uniformly one-directional even as aggregate buying stays firm.",
+      "url": "https://discoveryalert.com/news/gold-silver-prices-central-bank-buying-december-2026/"
     },
     {
-      "title": "10-year real yield elevated near 1-year high",
-      "direction": "bearish",
-      "horizon": "both",
-      "eventDate": "2026-12-22",
-      "summary": "The 10-year real yield stood at 2.86%, higher than 91% of the past year's readings and up on both 30- and 90-day views. Higher real yields increase the opportunity cost of holding non-yielding gold.",
-      "url": "https://fred.stlouisfed.org/series/DFII10"
+      "title": "Bank of Korea makes first physical gold purchase in 13 years",
+      "direction": "bullish",
+      "horizon": "long",
+      "eventDate": "2026-12-14",
+      "summary": "On December 14 the Bank of Korea said it bought 350 kilograms of locally produced gold, its first physical purchase in 13 years. The amount is small and did not change the broader price trend.",
+      "url": "https://www.xauusdglobal.com/tools/central-bank-gold-tracker/"
+    },
+    {
+      "title": "Gold rebounds from dip toward $3,580 as dollar eases",
+      "direction": "bullish",
+      "horizon": "short",
+      "eventDate": "2026-12-24",
+      "summary": "Into the thin Christmas Eve session gold recovered from a dip toward $3,580 as the dollar eased and buyers returned. The bounce is modest and already reflected in current prices.",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
     }
   ],
   "calls": [
@@ -186,8 +194,8 @@
       "horizon": "Next 1–4 weeks",
       "signal": "SELL",
       "confidence": "high",
-      "reason": "Over the next 1–4 weeks conditions look more challenging than supportive: spot is down 3.6% over 20 days and sits 2.9% below its 50-day average, while the broad dollar's 30-day climb is a strong headwind. No dated event points the other way, so the scorecard's SELL reading stands at high confidence.",
-      "invalidation": "A daily close above $4,121 would break this view.",
+      "reason": "Over the past 20 days gold has fallen 4.3% and trades 2.6% below its 50-day average, while the broad dollar has pushed to a one-year high, the single most adverse factor on the scorecard. A small rebound from the December 24 dip near $3,580 does not offset that backdrop over a 1-4 week horizon.",
+      "invalidation": "A daily close above $4,121 would break this standing short-term call.",
       "since": "2026-11-16",
       "previous": {
         "signal": "HOLD",
@@ -210,8 +218,8 @@
       "horizon": "Next 3–12 months",
       "signal": "SELL",
       "confidence": "high",
-      "reason": "Over 3–12 months the trend is firmly lower: spot is 11.5% below its 200-day average, the 50-day sits 8.9% below the 200-day, the 90-day return is -15.6%, and price is 34.2% below the 52-week high. A dollar up 5.3% over 90 days adds pressure, leaving a high-confidence SELL.",
-      "invalidation": "A daily close above $4,673 would break this view.",
+      "reason": "Price sits 11.4% below its 200-day average, the 50-day average is 9.0% below the 200-day, and gold is down 15.1% over 90 days and 34.2% from its 52-week high. The December 9 Fed hike to 4.00%-4.25% and a dollar at a one-year high reinforce a challenging setup, which firm official-sector buying has cushioned but not reversed.",
+      "invalidation": "A daily close above $4,673 would break this standing long-term call.",
       "since": "2026-11-16",
       "previous": {
         "signal": "BUY",
@@ -232,7 +240,7 @@
   "keyLevels": [
     {
       "label": "Spot",
-      "value": "$3,614",
+      "value": "$3,616",
       "emphasis": true
     },
     {
@@ -245,30 +253,42 @@
     },
     {
       "label": "50-day average",
-      "value": "$3,722"
+      "value": "$3,713"
     },
     {
       "label": "200-day average",
-      "value": "$4,084"
+      "value": "$4,081"
     },
     {
       "label": "52-week high",
       "value": "$5,496"
     }
   ],
-  "analysisMarkdown": "## Where the price sits\n\nGold spot is **$3,613.91** per ounce, essentially flat on the day (-0.01%). The one-year context is unambiguous: price sits **34.2% below** the 52-week high of **$5,496** reached on 2026-01-29, and only modestly above the 52-week low of **$3,533** set on 2026-11-21. This is the lower end of gold's own 1-year range — not record territory, despite how elevated prices looked earlier this year.\n\nMomentum is negative across every window the scorecard measures:\n\n- **20-day return:** -3.6%\n- **90-day return:** -15.6%\n- **1-year return:** -20.6%\n\nSpot trades **2.9% below** its 50-day average ($3,722) and **11.5% below** its 200-day average ($4,084). When price is beneath both averages and the shorter average is well under the longer one, the trend structure is bearish on both horizons. The 20-day closing range of $3,588 to $3,799, with 24% annualised volatility, frames the near-term battleground.\n\n## The macro backdrop\n\nTwo forces dominate, and both work against gold right now:\n\n- **The dollar.** The Federal Reserve's trade-weighted **broad dollar index** is at **125.88**, up 2.74 over 30 days and 6.37 over 90 days — higher than **100%** of readings in the past year. A dollar at a 1-year high makes gold more expensive outside the United States and is one of the most reliable headwinds for the metal. Note this is the broad trade-weighted index, not the ICE \"DXY.\"\n- **Real yields.** The **10-year real yield** is **2.86%**, up 0.09pp over 30 days and 0.10pp over 90 days, and higher than **91%** of the past year's readings. Because gold pays no income, a high and rising real yield raises the opportunity cost of holding it. The nominal 10-year Treasury yield is **5.02%**, with a 10-year breakeven inflation rate of **2.16%** — inflation expectations have actually eased 0.19pp over 90 days, removing an inflation-hedge tailwind.\n\nIn short, the macro picture gives gold little to lean on: a firm dollar, elevated real rates, and softening inflation compensation.\n\n## The scorecard, in plain language\n\n**Short term (1–4 weeks):** The scorecard totals **-4**, a baseline **SELL**. The negative 20-day return and the below-50-day-average position each count against gold, and the dollar's 30-day advance is flagged as *strongly adverse*. The stretch-from-average and real-yield change read neutral. The standing SELL has been in place since 2026-11-16.\n\n**Long term (3–12 months):** The scorecard totals **-5**, also a baseline **SELL**. Price below the 200-day average, the 50-day below the 200-day, the deeply negative 90-day return, the 34.2% distance from the 52-week high, and the 90-day dollar gain all count against gold. Only the real-yield change is neutral.\n\n## Events driving the market\n\nLive reporting into year-end shows gold **drifting lower**, trading near $3,643 on 2026-12-21 versus roughly $3,664 a week earlier — consistent with the measured 20-day decline. The dollar's push to a 1-year high and the climb in real yields are the dated macro developments doing the heavy lifting. Crucially, **none of these point bullish**. For an adjustment to lift either call by one step, I would need a specific, dated, sourced event — a central-bank decision, a data surprise, a geopolitical shock — that pushed *in gold's favour* and that the scorecard cannot yet see. No such catalyst is present in the window (10 days for the short term, 45 days for the long term). A -1 step would have no effect on today's published call, so both horizons default to **step 0**.\n\n## Outlook and risks\n\n**Short-term outlook:** Conditions over the next few weeks look **more challenging than supportive**. The trend, the moving-average position, and a strengthening dollar align to the downside. This view would be overturned by a **daily close above $4,121** — a long way from current levels — which would signal the near-term setup had materially improved.\n\n**Long-term outlook:** The 3–12 month setup is **firmly adverse**: a broad downtrend, price far below both averages, and a dollar up more than 5% over 90 days. It would take a **daily close above $4,673** to break this view.\n\n**Risks to the bearish read:** Gold's history is full of sharp reversals. The biggest risk to both calls is a **turn in the dollar or in real yields** — a dovish policy surprise, a weak jobs or inflation print, or a geopolitical flare-up that revives safe-haven demand could lift gold quickly, especially with price already near its 52-week low where downside may be more limited. Structural support from official-sector demand remains in the background, but as a standing condition it is already reflected in prices and does not alter today's signal. On the other side, a still-stronger dollar or higher real yields would simply deepen the existing pressure.\n\n**Bottom line:** Measured conditions describe a market under pressure on both horizons. Both calls read **SELL** — a description of the setup, not advice about any individual's holdings.",
+  "analysisMarkdown": "## Where gold sits today\n\nSpot gold is $3,616.44, essentially flat on the day at +0.09%. That price sits **34.2% below the 52-week high of $5,496** reached on 2026-01-29, and just above the 52-week low of $3,533 set on 2026-11-21. In other words, gold is trading in the lower reaches of its own one-year range, not near any record.\n\nThe trend indicators lean the same way. Spot is **2.6% below its 50-day average** of $3,713 and **11.4% below its 200-day average** of $4,081. Returns are negative across every window the scorecard tracks: **-4.3% over 20 days, -15.1% over 90 days, and -20.8% over the year**. The 20-day closing range has been $3,588 to $3,799, with annualised volatility around 24%.\n\n## The macro backdrop\n\nTwo forces dominate. First, the **broad dollar index stands at 125.88**, up 2.74 over 30 days and 6.37 over 90 days, and **higher than 100% of readings in the past year** — a one-year high. A strong dollar makes dollar-priced gold more expensive for other buyers and is the most adverse single input in the short-term scorecard.\n\nSecond, real yields are firm. The **10-year real yield is 2.86%**, up 0.09 percentage point over 30 days and higher than 91% of the past year's readings. The **10-year Treasury yield is 5.02%**, with inflation breakevens near 2.16%. Elevated real yields raise the opportunity cost of holding gold, which pays no income.\n\n## The scorecard in plain language\n\n**Short term (1-4 weeks):** The scorecard reads -4, a baseline **SELL**. The 20-day return (-4.3%) and the price's position below the 50-day average both count against gold, and the 30-day rise in the broad dollar registers as strongly adverse. The 30-day move in real yields is neutral, and the stretch from the 50-day average is too small to flag a contrarian bounce. This is a standing SELL dating to 2026-11-16.\n\n**Long term (3-12 months):** The scorecard reads -5, also a baseline **SELL**. Price below the 200-day average, the 50-day average below the 200-day (a downward-sloping trend structure), the 90-day decline, the 34.2% distance from the 52-week high, and the 90-day rise in the dollar all weigh negative. The 90-day change in real yields is neutral. This standing SELL also dates to 2026-11-16.\n\n## The events driving the market\n\nThe defining event is the **Federal Reserve's December 9 decision to raise its benchmark rate to 4.00%-4.25%**, accompanied by a hawkish outlook for 2027. The immediate reaction was choppy — a sharp drop followed by a brief rebound — but the broader message of higher-for-longer policy has kept pressure on gold through the rest of the month.\n\nOfficial-sector flows are mixed in the detail even if firm in aggregate. **Central banks bought a net 321 tonnes in the third quarter**, and year-to-date buying has been substantial. Yet on **December 14 the Reserve Bank of Australia disclosed a 36-tonne sale**, while the **Bank of Korea made a small 350-kilogram purchase** the same day — its first physical buy in 13 years. Steady central-bank demand has acted as a cushion under prices, but it has not been enough to reverse the decline driven by the dollar and yields.\n\nMore recently, gold **rebounded from a dip toward $3,580 on December 24** as the dollar eased slightly into a thin holiday session. That bounce is modest and already captured in the current price; it does not amount to a dated catalyst strong enough to shift either call.\n\n## Short-term outlook and risks\n\nOver the next 1-4 weeks, conditions look more challenging than supportive. Negative momentum, a price below the 50-day average, and a dollar at a one-year high dominate. The main risk to this reading is a dollar pullback or a soft data surprise that eases rate expectations, which could lift gold; the short-term call would be reconsidered on a daily close above $4,121.\n\n## Long-term outlook and risks\n\nOver 3-12 months, the setup is likewise adverse: the trend structure is negative, the metal is far below its 200-day average and its 52-week high, and recent Fed action points to continued pressure. Firm official-sector buying is the chief offsetting force and could stabilise prices if the dollar and yields turn. The long-term call would be reconsidered on a daily close above $4,673.\n\n## Bottom line\n\nBoth horizons read SELL — descriptions of a market where a strong dollar, firm real yields, and a recent rate hike outweigh steady central-bank demand. No dated event in the permitted window justifies nudging either call off its scorecard baseline, so both stand at high confidence.",
   "sources": [
     {
-      "title": "Gold Price Today on December 21, 2026 (USA TODAY / Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-21-111002601.html"
+      "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm"
     },
     {
-      "title": "FRED — Nominal Broad U.S. Dollar Index (DTWEXBGS)",
-      "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+      "title": "Gold slides after the Fed's December hike while central banks keep buying",
+      "url": "https://startupfortune.com/gold-slides-after-the-feds-december-hike-while-central-banks-keep-buying/"
     },
     {
-      "title": "FRED — 10-Year Treasury Inflation-Indexed Real Yield (DFII10)",
-      "url": "https://fred.stlouisfed.org/series/DFII10"
+      "title": "Gold and Silver Prices Slip as Central Bank Buying Stays Firm - Discovery Alert",
+      "url": "https://discoveryalert.com/news/gold-silver-prices-central-bank-buying-december-2026/"
+    },
+    {
+      "title": "Central Bank Gold Buying Tracker: Purchases by Country",
+      "url": "https://www.xauusdglobal.com/tools/central-bank-gold-tracker/"
+    },
+    {
+      "title": "Daily precious metals market report: December 24, 2026 - USAGOLD",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
+    },
+    {
+      "title": "Gold Price Today on December 24, 2026 - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-24-110915832.html"
     }
   ]
 }
